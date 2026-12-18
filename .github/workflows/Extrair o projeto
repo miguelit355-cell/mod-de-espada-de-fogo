@@ -1,2 +1,0 @@
-      - name: Extrair projeto
-        run: unzip -o firesword-project.zip -d .
